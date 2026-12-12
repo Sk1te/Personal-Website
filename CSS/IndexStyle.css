@@ -8,13 +8,12 @@ body {
     background-attachment: fixed;
 }
 
-
 main{
+    
     padding-top: 8vh;
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr)
 }
-
 main .Text{
     display: flex;
     flex-direction: column;
@@ -23,7 +22,6 @@ main .Text{
 
     text-align: center;
 }
-
 main .Text h2{
     display: block;
     align-items: center;
@@ -36,21 +34,23 @@ main .Text h2{
 
     animation: Entry-Text 1s ease-out 1;
 }
-
 main .Text h2 a{
     display: inline-block;
     align-content: center;
     color: white;
 }
-
 main .Photo-Container{
   width: 100%;
   height: 100%;
 }
 
+.Letter-Glow{
+    cursor:pointer;
+}
 .Letter-Glow a{
     display:inline-block;
     text-decoration: none;
+    
 
     animation: Glow-Chase 1s infinite;
     animation-delay: calc(0.15s * var(--i));
@@ -80,7 +80,6 @@ main .Photo-Container{
         filter: brightness(60%) 
       }
 }
-
 @keyframes Entry-Text{
     0% { 
         opacity: 0;
@@ -99,7 +98,7 @@ main .Photo-Container{
     }
 
     50% {
-      color: #00ffcc;
+      color: var(--glint-color, #00ffcc);
       transform: translateY(-3px); 
     }
 
@@ -114,7 +113,6 @@ main .Photo-Container{
       display: flex;
       flex-direction: column;
     }
-
     main .Text h2{
       text-align: center;
 

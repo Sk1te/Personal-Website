@@ -19,11 +19,12 @@ header{
     height: 8vh;
 
     display: flex;
-    place-content: space-between;
+    place-content: center space-between;
     flex-wrap: nowrap;
 
     width: 100%;
 
+    color: white;
     opacity: 0.75;
     background-color: #101050;
     animation: Entry 1s ease-out 1;
@@ -35,20 +36,94 @@ header{
 }
 
 .TopNav a{
-
     display: flex;
     justify-content: center;
     align-items: center;
 
     padding: 0.5em 0.5em;
 
-    color: white;
+    color: inherit;
     font-family: OCRAStd; /* font propriu */
     text-align: center;
     text-decoration: none; /* in mod normal apare underlined */
     font-size: calc(0.8vw + 0.8vh);
 }
 
+.TopNav label{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    place-self: center center;
+
+    cursor: pointer;
+    gap:0.8vh;
+    
+    color: inherit;
+    font-family: OCRAStd; /* font propriu */
+    text-align: center;
+    text-decoration: none; /* in mod normal apare underlined */
+    font-size: calc(0.8vw + 0.8vh);
+}
+
+.TopNav select{
+    width: auto;
+    cursor: pointer;
+    
+    border: none;
+
+    color: inherit;
+    font-family: OCRAStd; /* font propriu */
+    text-align: center;
+    text-decoration: none; /* in mod normal apare underlined */
+    font-size: calc(0.8vw + 0.8vh);
+}
+
+.TopNav .Blue{
+    place-self: center center;
+
+    color: white;
+    background-color: #101050;
+}
+.TopNav .Black{
+    place-self: center center;
+
+    color:white;
+    background-color: black;
+}
+.TopNav .White{
+    place-self: center center;
+
+    color:black;
+    background-color: white;
+}
+.TopNav .Purple{
+    place-self: center center;
+
+    color:white;
+    background-color: rgb(65, 2, 65);
+}
+
+
+#Theme:has(option.Blue:checked){
+    color:white;
+    background-color: #101050;
+}
+#Theme:has(option.Black:checked){
+    color:white;
+    background-color: Black;
+}
+#Theme:has(option.White:checked){
+    color:black;
+    background-color: white;
+}
+#Theme:has(option.Purple:checked){
+    color:white;
+    background-color: #410241;
+}
+
+.TopNav label:hover{
+    outline: 2px solid #36454F; 
+}
 .TopNav a:hover { /* :hover la orice aplica proprietati cand treci cu mouseul peste */
     background-color: #36454F; 
 }
