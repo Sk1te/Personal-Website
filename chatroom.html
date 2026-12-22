@@ -1,0 +1,147 @@
+<!DOCTYPE html >
+
+<html lang = "en">
+
+<head>
+    <title> Panduru Raul-Stefan </title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Raul">
+    <meta name="description" content="Discover me and my skills, project done to learn and enhance web development">
+    <meta name="keywords" content="Web_Dev CV Skills Personal_Project Discover Journey About_Me">
+
+    <link rel="stylesheet" href="CSS/ChatroomStyle.css" type="text/css"> 
+    <link rel="stylesheet" href="CSS/TopNav.css" type="text/css"> 
+    
+    <script src="JS/ChangeTheme.js" defer></script>
+    <script src="JS/(Un)HideNavbar.js" defer></script>
+    <script src="JS/SendMessage.js" defer></script>
+    <script src="JS/Auth.js" defer></script>
+    <script src="JS/ChangeProfilePicture.js" defer></script>
+    
+    <link rel="Icon" href="Resources/IconPlaceholder.jpg" type="image/x-icon">
+</head>
+
+<body class="locked">
+
+    <dialog id="authDialog" aria-labelledby="authTitle">
+        <form id="authForm" method="dialog" novalidate>
+
+            <h2 id="authTitle">Log in</h2>
+
+            <label>
+                Username
+                <input type="text" autocomplete="username" autofocus>
+            </label>
+
+            <label id="emailField" hidden>
+                Email
+                <input type="email">
+            </label>
+
+            <label>
+                Password
+                <input id="password" type="password"
+                       autocomplete="current-password">
+            </label>
+
+            <label id="photoField" hidden>
+                Profile photo
+                <input type="file" accept="image/*">
+            </label>
+
+            <button id="authSubmit" type="submit">
+                Log in
+            </button>
+
+            <button id="switchMode" type="button">
+                Create an account
+            </button>
+
+            <a href="index.html">Back to home</a>
+
+        </form>
+    </dialog>
+
+    <header>
+        <div class="TopNav">
+            <div>
+                <a href="index.html"> Panduru Raul-Stefan</a>
+
+                 <details class="Dropdown">
+                    <summary>| Discover ▾ |</summary>
+
+                        <div class="Content">
+                            <a href="about-me.html">About Me</a>
+                            <a href="skills.html">Skills</a>
+                            <a href="projects.html">Projects</a>
+                            <a href="chatroom.html">Chatroom</a>
+                        </div>
+                </details>
+            
+                <a href="Resources/CV-Raul-StefanPanduru.pdf" download="Resources/CV-Raul-StefanPanduru.pdf"> Download CV</a>
+            </div>
+
+            <div>
+                <label for="Theme" class ="ThemeSelect"> 
+                    Theme
+                    <select id="Theme">
+                        <option class="Blue"> Blue </option>
+                        <option class="Black"> Black </option>
+                        <option class="White"> White </option>
+                        <option  class="Purple"> Purple </option>
+                    </select>
+                </label>
+
+                <a href="https://discord.com/users/494527944547631114"> <img src="Resources/Discord-logo.jpg" alt="Discord" width="30" height="30"> </a> 
+                <a href="https://www.instagram.com/raul._.pan11/"> <img src="Resources/Instagram-logo.png" alt="Instagram" width="30" height="30"></a>
+                <a href="https://www.linkedin.com/in/raul-stefan-panduru-07a42a3a9"> <img src="Resources/Linkedin-logo.jpg" alt="Linkedin" width="30" height="30"></a>
+                <a href="https://github.com/Sk1te"> <img src="Resources/Github-logo.png" alt="Github" width="30" height="30"></a>
+            </div>
+
+            <button id="Hide"> ^ </button>
+        </div>
+    </header>
+
+    <main>
+        <div id="chatbox">
+
+           <div id="profileInfo">
+                <span id="nickname"></span>
+
+                <button id="profileButton" type="button" aria-label="Change profile picture" title="Change profile picture"></button>
+           </div>
+
+            <input id="profileInput" type="file" accept="image/*" hidden>
+            <div id="messages"></div>
+
+            <div id="chatTools">
+                <div id="emojiPicker" hidden></div>
+
+                <input type="file" id="fileInput" hidden>
+
+                <button type="button" id="removeFile" hidden></button>
+            </div>
+
+            <div id="messageBar">
+                <button id="emojiButton" type="button">
+                    <img src="Resources/Emojibutton.jpeg" alt="Choose emoji">
+                </button>
+
+            <textarea id="messageInput" placeholder="Type a message..." aria-label="Message" rows="2"></textarea>
+            
+            <button id="linkButton" type="button">
+                <img src="Resources/Linkicon.jpeg" alt="Attach link">
+            </button>
+
+            <button id="sendButton" type="button">
+                <img src="Resources/Sendmessage.jpeg" alt="Send message">
+            </button>
+            </div>
+        </div>
+    </main>
+
+</body>
+
+</html>

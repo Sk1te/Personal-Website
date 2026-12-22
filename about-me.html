@@ -1,127 +1,144 @@
-<!DOCTYPE html>
+<!doctype html>
 
 <html lang="en">
 
 <head>
-    <title> Panduru Raul-Stefan </title>
+    <title>Panduru Raul-Stefan</title>
 
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="author" content="Raul">
-    <meta name="description" content="Discover me and my skills, project done to learn and enhance web development">
-    <meta name="keywords" content="Web_Dev CV Skills Personal_Project Discover Journey About_Me">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Raul" />
+    <meta name="description" content="Discover me and my skills, project done to learn and enhance web development" />
+    <meta name="keywords" content="Web_Dev CV Skills Personal_Project Discover Journey About_Me" />
 
-    <link rel="stylesheet" href="CSS/AboutStyle.css" type="text/css">
-    <link rel="stylesheet" href="CSS/TopNav.css" type="text/css">
-    
+    <link rel="stylesheet" href="CSS/AboutStyle.css" type="text/css" />
+    <link rel="stylesheet" href="CSS/TopNav.css" type="text/css" />
+
     <script src="JS/ChangeTheme.js" defer></script>
     <script src="JS/AboutMeKeybinds.js" defer></script>
+    <script src="JS/(Un)HideNavbar.js" defer></script>
 
-    <link rel="Icon" href="Resources/IconPlaceholder.jpg" type="image/x-icon">
+    <link rel="Icon" href="Resources/IconPlaceholder.jpg" type="image/x-icon" />
 </head>
 
 <body>
     <header>
         <div class="TopNav">
             <div>
-                <a href="index.html"> Panduru Raul-Stefan </a>
+                <a href="index.html"> Panduru Raul-Stefan</a>
 
-                <div class="Dropdown">
-                    <a href="about-me.html"> Discover ˅ </a> 
+                 <details class="Dropdown">
+                    <summary>| Discover ▾ |</summary>
 
-                    <div class="Content">
-                        <a href="about-me.html"> About Me </a>
-                        <a href="skills.html"> Skills </a>
-                        <a href="projects.html"> Projects </a>
-                    </div>
-                </div>
-            
-                <a href="Resources/CV-Raul-StefanPanduru.pdf" download="Resources/CV-Raul-StefanPanduru.pdf"> Download CV</a>
+                        <div class="Content">
+                            <a href="about-me.html">About Me</a>
+                            <a href="skills.html">Skills</a>
+                            <a href="projects.html">Projects</a>
+                            <a href="chatroom.html">Chatroom</a>
+                        </div>
+                </details>
+
+                <a href="Resources/CV-Raul-StefanPanduru.pdf" download="Resources/CV-Raul-StefanPanduru.pdf">
+                    Download CV</a>
             </div>
-
 
             <div>
-                <label for="Theme"> 
+                <label for="Theme" class="ThemeSelect">
                     Theme
                     <select id="Theme">
-                        <option class="Blue"> Blue </option>
-                        <option class="Black"> Black </option>
-                        <option class="White"> White </option>
-                        <option  class="Purple"> Purple </option>
+                        <option class="Blue">Blue</option>
+                        <option class="Black">Black</option>
+                        <option class="White">White</option>
+                        <option class="Purple">Purple</option>
                     </select>
                 </label>
-                
-                <a href="https://discord.com/users/494527944547631114"> <img src="Resources/Discord-logo.jpg" alt="Discord" width="30" height="30"> </a> 
-                <a href="https://www.instagram.com/raul._.pan11/"> <img src="Resources/Instagram-logo.png" alt="Instagram" width="30" height="30"></a>
-                <a href="https://www.linkedin.com/in/raul-stefan-panduru-07a42a3a9"> <img src="Resources/Linkedin-logo.jpg" alt="Linkedin" width="30" height="30"></a>
-                <a href="https://github.com/Sk1te"> <img src="Resources/Github-logo.png" alt="Github" width="30" height="30"></a>
+
+                <a href="https://discord.com/users/494527944547631114">
+                    <img src="Resources/Discord-logo.jpg" alt="Discord" width="30" height="30" />
+                </a>
+                <a href="https://www.instagram.com/raul._.pan11/">
+                    <img src="Resources/Instagram-logo.png" alt="Instagram" width="30" height="30" /></a>
+                <a href="https://www.linkedin.com/in/raul-stefan-panduru-07a42a3a9">
+                    <img src="Resources/Linkedin-logo.jpg" alt="Linkedin" width="30" height="30" /></a>
+                <a href="https://github.com/Sk1te">
+                    <img src="Resources/Github-logo.png" alt="Github" width="30" height="30" /></a>
             </div>
+
+            <button id="Hide">^</button>
         </div>
     </header>
 
     <main>
         <div class="Column1">
-            <input type = "checkbox" id="Toggle1">
+            <input type="checkbox" id="Toggle1" />
 
             <label for="Toggle1" class="Button">
-                <span class = "FirstButton"> Short description (1) </span>
+                <span class="FirstButton"> Short description (1) </span>
             </label>
 
-            <label for="Toggle1" class = "Text">
+            <label for="Toggle1" class="Text">
                 <span>
-                    Hi, I'm Raul, currently studying computer science and learning other things by myself. 
-                    I wish to work in this field and build software that innovates and solves everyday problems for customers. 
-                    In short, I want to show that programming isn't only logic, it is also a display of creativity.
-                    Even with languages like c++ being rather restrictive you are able and free to create anything. (1)
+                    Hi, I'm Raul, currently studying computer science and learning other
+                    things by myself. I wish to work in this field and build software
+                    that innovates and solves everyday problems for customers. In short,
+                    I want to show that programming isn't only logic, it is also a
+                    display of creativity. Even with languages like c++ being rather
+                    restrictive you are able and free to create anything. (1)
                 </span>
             </label>
         </div>
 
         <div class="Column2">
-            <input type = "checkbox" id="Toggle2">
+            <input type="checkbox" id="Toggle2" />
 
             <label for="Toggle2" class="Button">
-                <span class = "FirstButton"> Area of interest (2) </span>
+                <span class="FirstButton"> Area of interest (2) </span>
             </label>
 
             <label for="Toggle2" class="Text">
                 <span>
-                    My interests are within logical fields such as software development, maths and sometimes even linguistics (love deducing the rules).
-                    Expanding on software development, I aspire to become a jack of all trades, but I'd specialise in application development(especially game dev) and web development.
-                    I'm open to experiment with other concepts such as databases, machine learning, cybersecurity and more. (2)
+                    My interests are within logical fields such as software development,
+                    maths and sometimes even linguistics (love deducing the rules).
+                    Expanding on software development, I aspire to become a jack of all
+                    trades, but I'd specialise in application development(especially
+                    game dev) and web development. I'm open to experiment with other
+                    concepts such as databases, machine learning, cybersecurity and
+                    more. (2)
                 </span>
             </label>
         </div>
 
         <div class="Column1">
-           
-           <input type = "checkbox" id="Toggle3">
+            <input type="checkbox" id="Toggle3" />
 
-           <label for="Toggle3" class="Button">
-                <span class = "FirstButton"> Social traits (3) </span>
-           </label>
+            <label for="Toggle3" class="Button">
+                <span class="FirstButton"> Social traits (3) </span>
+            </label>
 
-           <label for="Toggle3" class="Text">
+            <label for="Toggle3" class="Text">
                 <span>
-                    I find myself working better in a team environment and able to manage a small team, distribute tasks and do at least my part of the job.
-                    I've got great teaching skills and am open to being taught anything.
-                    Other relevant traits: energetic, humoristic, optimistic, teamplayer. (3)
+                    I find myself working better in a team environment and able to
+                    manage a small team, distribute tasks and do at least my part of the
+                    job. I've got great teaching skills and am open to being taught
+                    anything. Other relevant traits: energetic, humoristic, optimistic,
+                    teamplayer. (3)
                 </span>
-           </label>
+            </label>
         </div>
 
-         <div class="Column2">
-            <input type = "checkbox" id="Toggle4">
-                
+        <div class="Column2">
+            <input type="checkbox" id="Toggle4" />
+
             <label for="Toggle4" class="Button">
-                <span class = "FirstButton"> Hobbys (4)</span>
+                <span class="FirstButton"> Hobbys (4)</span>
             </label>
 
             <label for="Toggle4" class="Text">
                 <span>
-                    Seeing I'm a logic lover my hobbys include chess, gaming, other board games.
-                    Physical activities are also on the list of preferences: table tennis, body building in the gym.
-                    Creativity wise I engage with music and sandbox games. (4)
+                    Seeing I'm a logic lover my hobbys include chess, gaming, other
+                    board games. Physical activities are also on the list of
+                    preferences: table tennis, body building in the gym. Creativity wise
+                    I engage with music and sandbox games. (4)
                 </span>
             </label>
         </div>
@@ -129,4 +146,5 @@
 
     <footer></footer>
 </body>
+
 </html>

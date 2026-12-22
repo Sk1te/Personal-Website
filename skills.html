@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="CSS/TopNav.css" type="text/css">
     
     <script src="JS/ChangeTheme.js" defer></script>
+    <script src="JS/(Un)HideNavbar.js" defer></script>
 
     <link rel="Icon" href="Resources/IconPlaceholder.jpg" type="image/x-icon">
 
@@ -23,25 +24,26 @@
 
 <body>
     <header>
-       <div class="TopNav">
+        <div class="TopNav">
             <div>
-                <a href="index.html"> Panduru Raul-Stefan </a>
+                <a href="index.html"> Panduru Raul-Stefan</a>
 
-                <div class="Dropdown">
-                    <a href="about-me.html"> Discover ˅ </a> 
+                 <details class="Dropdown">
+                    <summary>| Discover ▾ |</summary>
 
-                    <div class="Content">
-                        <a href="about-me.html"> About Me </a>
-                        <a href="skills.html"> Skills </a>
-                        <a href="projects.html"> Projects </a>
-                    </div>
-                </div>
+                        <div class="Content">
+                            <a href="about-me.html">About Me</a>
+                            <a href="skills.html">Skills</a>
+                            <a href="projects.html">Projects</a>
+                            <a href="chatroom.html">Chatroom</a>
+                        </div>
+                </details>
             
                 <a href="Resources/CV-Raul-StefanPanduru.pdf" download="Resources/CV-Raul-StefanPanduru.pdf"> Download CV</a>
             </div>
 
             <div>
-                <label for="Theme"> 
+                <label for="Theme" class ="ThemeSelect"> 
                     Theme
                     <select id="Theme">
                         <option class="Blue"> Blue </option>
@@ -50,12 +52,14 @@
                         <option  class="Purple"> Purple </option>
                     </select>
                 </label>
-                
+
                 <a href="https://discord.com/users/494527944547631114"> <img src="Resources/Discord-logo.jpg" alt="Discord" width="30" height="30"> </a> 
                 <a href="https://www.instagram.com/raul._.pan11/"> <img src="Resources/Instagram-logo.png" alt="Instagram" width="30" height="30"></a>
                 <a href="https://www.linkedin.com/in/raul-stefan-panduru-07a42a3a9"> <img src="Resources/Linkedin-logo.jpg" alt="Linkedin" width="30" height="30"></a>
                 <a href="https://github.com/Sk1te"> <img src="Resources/Github-logo.png" alt="Github" width="30" height="30"></a>
             </div>
+
+            <button id="Hide"> ^ </button>
         </div>
     </header>
 

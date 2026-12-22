@@ -1,0 +1,359 @@
+body{
+    border: 0;
+    margin: 0;
+    padding: 0;
+
+    background-image: url("../Resources/background-index.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+main{
+    height:100vh;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+}
+
+#chatbox{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    width: 90%;
+    height: 78%;
+    
+    background-color: rgba(0, 0, 0, 0.5); 
+    border: calc(0.1vw + 0.1vh);
+    border-style: solid;
+    border-color:rgba(255, 255, 255, 0.7);
+    border-radius: 0.5rem;
+}
+
+#messages {
+    flex: 1;
+    overflow-y: auto;
+    color: white;
+    padding: 1rem;
+    overflow-wrap: anywhere;
+}
+
+#messageBar {
+    display: flex;
+    align-items: center;
+
+    margin: 0 1rem 1rem;
+    padding: 0.25rem;
+
+    background-color: rgba(0, 0, 0, 0.65);
+    border: 1px solid #bbb;
+    border-radius: 0.5rem;
+}
+
+#messageInput {
+    flex: 1;
+    min-width: 0;
+    padding: 0.5rem;
+
+    background: transparent;
+    color: white;
+    border: none;
+    resize: none;
+
+    font: 1rem OCRAStd, monospace;
+}
+
+#messageBar button {
+    display: grid;
+    place-items: center;
+
+    width: 44px;
+    height: 44px;
+
+    background: transparent;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#messageBar button:hover {
+    background-color: #36454F;
+}
+
+#messageBar img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+
+    filter: contrast(2) invert(1);
+    mix-blend-mode: screen;
+}
+
+#messages .message {
+    position: relative;
+    box-sizing: border-box;
+
+    width: fit-content;
+    min-width: 3rem;
+    max-width: 50%;
+
+    padding: 0.6rem 1rem;
+
+    text-align: center;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.4;
+    font-size: clamp(1rem, 0.8vw + 0.8vh, 1.5rem);
+
+    background: transparent;
+}
+
+#messages .message::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    border: 1px solid white;
+    border-radius: 1rem;
+
+    clip-path: polygon(
+        0 0, 100% 0, 100% 100%,
+        30px 100%, 30px 90%,
+        16px 90%, 16px 100%, 0 100%
+    );
+
+    pointer-events: none;
+}
+
+#messages .message::after {
+    content: "";
+    position: absolute;
+
+    left: 16px;
+    top: calc(100% - 1px);
+
+    width: 15px;
+    height: 12px;
+    background: white;
+
+    clip-path: polygon(
+        0 0, 1px 0, 1px 10px,
+        13px 0, 100% 0, 0 100%
+    );
+
+    pointer-events: none;
+}
+
+#emojiPicker, #removeFile {
+    box-sizing: border-box;
+    max-width: calc(100% - 2rem);
+    margin: 0 1rem 0.5rem;
+
+    background-color: rgba(8, 15, 30, 0.55);
+    backdrop-filter: blur(6px);
+
+    border: 1px solid white;
+    border-radius: 0.5rem;
+}
+
+#emojiPicker:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0.2rem;
+}
+
+#emojiPicker button {
+    background: transparent;
+    border: none;
+    border-radius: 0.35rem;
+    padding: 0.5rem;
+    font-size: 1.4rem;
+}
+
+#removeFile {
+    margin-left: auto;
+    color: white;
+    padding: 0.6rem 1rem;
+    overflow-wrap: anywhere;
+}
+
+#emojiPicker button, #removeFile {
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#emojiPicker button:is(:hover, :focus-visible),
+#removeFile:is(:hover, :focus-visible) {
+    background-color: rgba(65, 85, 110, 0.8);
+}
+
+#messages a {
+    display: block;
+    color: #a9dcff;
+}
+
+#chatTools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+body.locked header, body.locked main {
+    display: none;
+}
+
+#authDialog {
+    box-sizing: border-box;
+    width: min(90vw, 24rem);
+    padding: 1.5rem;
+
+    color: white;
+    background: rgba(8, 15, 30, 0.9);
+
+    border: 1px solid white;
+    border-radius: 1rem;
+
+    font: 1rem system-ui;
+}
+
+#authDialog::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(6px);
+}
+
+#authForm {
+    display: grid;
+    gap: 1rem;
+}
+
+#authTitle, #authForm a {
+    text-align: center;
+    color: white;
+    margin: 0;
+}
+
+#authForm input, #authForm button {
+    display: block;
+    box-sizing: border-box;
+
+    width: 100%;
+    padding: 0.65rem;
+
+    border: 1px solid #bbb;
+    border-radius: 0.5rem;
+
+    background: transparent;
+    color: white;
+    font: inherit;
+}
+
+#authForm input {
+    margin-top: 0.3rem;
+}
+
+#authForm button {
+    cursor: pointer;
+}
+
+#authForm #authSubmit {
+    background: #101050;
+}
+
+#authForm button:hover {
+    border-color: #69dfff;
+}
+#messages .messageRow {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.65rem;
+
+    margin-bottom: 1.4rem;
+}
+
+#messages .avatar {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    width: 2.5rem;
+    height: 2.5rem;
+
+    transform: translateY(0.7rem);
+
+    box-sizing: border-box;
+    border: 1px solid white;
+    border-radius: 50%;
+    overflow: hidden;
+
+    background-color: #101050;
+    font: bold 1rem system-ui;
+}
+
+#messages .avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#messages .messageSender {
+    display: block;
+    text-align: left;
+    margin-bottom: 0.25rem;
+
+    font-size: 0.9rem;
+    color: #a9dcff;
+}
+
+#profileInfo {
+    position: absolute;
+    top: 0.75rem;
+    right: 1.25rem;
+    z-index: 1;
+
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+
+    max-width: calc(50% - 5rem);
+}
+
+#nickname {
+    color: white;
+    font: bold 1rem system-ui;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#profileButton {
+    flex-shrink: 0;
+
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+
+    border: 1px solid white;
+    border-radius: 50%;
+    overflow: hidden;
+
+    background: #101050;
+    color: white;
+    font: bold 1rem system-ui;
+    cursor: pointer;
+}
+
+#profileButton img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#profileButton:is(:hover, :focus-visible) {
+    outline: 2px solid #69dfff;
+    outline-offset: 3px;
+}

@@ -37,7 +37,7 @@ main{
     border: calc(0.1vw + 0.1vh);
     border-style: solid;
     border-color:rgba(255, 255, 255, 0.7);
-
+    border-radius: 0.5rem;
     padding: calc(0.25vw + 0.25vh);
 
     background-color: rgba(0, 0, 0, 0.5);   

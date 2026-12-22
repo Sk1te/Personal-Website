@@ -1,41 +1,78 @@
 function ChangeTheme() {
   localStorage.setItem("Theme", Theme.value);
   let SelectedTheme = Theme.value;
-  let NavBar = document.getElementsByClassName("TopNav");
-  let Background = document.getElementsByTagName("body");
-  let Image = document.getElementsByClassName("Photo");
+  let NavBar = document.getElementsByClassName("TopNav")[0];
+  let Background = document.getElementsByTagName("body")[0];
+  let Image = document.getElementsByClassName("Photo")[0];
+  
 
   switch (SelectedTheme) {
     case "Blue":
-      NavBar[0].style.backgroundColor = "#101050";
-      NavBar[0].style.color = "White";
+      NavBar.style.backgroundColor = "#101050";
+      NavBar.style.color = "White";
 
-      Background[0].style.backgroundImage = 'url("Resources/background-index.jpg")';
-      if(Image[0]) Image[0].src = "Resources/Me.jpeg";
+      Background.style.backgroundImage = 'url("Resources/background-index.jpg")';
+
+      if(Image) {
+        Image.style.opacity=0;
+
+        setTimeout(function() {
+           Image.src = "Resources/Me.jpeg";
+           Image.style.opacity=100;
+        },300);
+      }
+
       break;
 
     case "Black":
-      NavBar[0].style.backgroundColor = "Black";
-      NavBar[0].style.color = "White";
+      NavBar.style.backgroundColor = "Black";
+      NavBar.style.color = "White";
 
-      Background[0].style.backgroundImage ='url("Resources/background-indexBlack.jpg")';
-      if(Image[0]) Image[0].src = "Resources/Me-Black.jpg";
+      Background.style.backgroundImage ='url("Resources/background-indexBlack.jpg")';
+
+      if(Image){
+        Image.style.opacity=0;
+      
+        setTimeout(function() {
+           Image.src = "Resources/Me-Black.jpg";
+           Image.style.opacity=100;
+        },300);
+      }
+
       break;
 
     case "White":
-      NavBar[0].style.backgroundColor = "White";
-      NavBar[0].style.color = "Black";
+      NavBar.style.backgroundColor = "White";
+      NavBar.style.color = "Black";
 
-      Background[0].style.backgroundImage = 'url("Resources/background-indexWhite.jpg")';
-      if(Image[0]) Image[0].src = "Resources/Me-White.jpg";
+      Background.style.backgroundImage = 'url("Resources/background-indexWhite.jpg")';
+
+      if(Image){
+        Image.style.opacity=0;
+
+        setTimeout(function() {
+           Image.src = "Resources/Me-White.jpg";
+           Image.style.opacity=100;
+        },300);
+      }
+
       break;
 
     case "Purple":
-      NavBar[0].style.backgroundColor = "#410241";
-      NavBar[0].style.color = "White";
+      NavBar.style.backgroundColor = "#410241";
+      NavBar.style.color = "White";
 
-      Background[0].style.backgroundImage = 'url("Resources/background-indexPurple.jpg")';
-      if(Image[0]) Image[0].src = "Resources/Me-Purple.jpg";
+      Background.style.backgroundImage = 'url("Resources/background-indexPurple.jpg")';
+
+      if(Image) {
+        Image.style.opacity=0;
+
+        setTimeout(function() {
+           Image.src = "Resources/Me-Purple.jpg";
+           Image.style.opacity=100;
+        },300);
+      }
+
       break;
   }
 }
