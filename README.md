@@ -1,1 +1,1 @@
-A website madea by me in the process of learning html, css and javascript. 
+A website made by me in the process of learning html, css and javascript. 
